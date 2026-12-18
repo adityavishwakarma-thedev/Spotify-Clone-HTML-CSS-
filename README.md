@@ -16,8 +16,8 @@ A frontend clone of Spotify's web player interface, built using HTML and CSS. Th
 - Font Awesome
 
 ## Screenshots
-<img width="800" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/00c23f8b-d720-49ed-9994-ad6d07ca5e4d" />
-<img width="800" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/720fb4bc-4129-4653-ad47-15cdf1835c6b" />
+<img width="800" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/f9290064-52ba-4503-8221-f995f34c6e59" />
+<img width="800" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/9f293579-fa0f-4857-b5ff-05c2b9be8202" />
 
 ## Status
 - Desktop only, not responsive yet
